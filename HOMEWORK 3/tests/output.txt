@@ -1,0 +1,8 @@
+Disk formatted successfully.
+Directory created: /docs
+File created: /docs/notes.txt
+13
+MerhabaMiniFS
+notes.txt
+File deleted: /docs/notes.txt
+Directory deleted: /docs

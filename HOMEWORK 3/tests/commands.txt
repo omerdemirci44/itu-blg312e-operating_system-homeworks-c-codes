@@ -1,0 +1,8 @@
+mkfs
+mkdir_fs /docs
+create_fs /docs/notes.txt
+write_fs /docs/notes.txt MerhabaMiniFS
+read_fs /docs/notes.txt
+ls_fs /docs
+delete_fs /docs/notes.txt
+rmdir_fs /docs

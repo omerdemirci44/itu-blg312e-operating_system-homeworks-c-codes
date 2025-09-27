@@ -1,0 +1,74 @@
+# MiniFS - Homework 3
+# Student: Ömer Talha Demirci
+# No: 150210711 
+# Docker-based execution log
+
+# 1. Create Docker Container with Project Mount
+docker run -it -v D:/MiniFS:/home/dev/MiniFS ubuntu:22.04
+
+# 2. Update and Install Compiler
+apt update && apt install build-essential -y
+
+# 3. Navigate to Project Directory
+cd /home/dev/MiniFS
+
+# 4. Clean Previous Builds (if Makefile supports it)
+make clean
+
+# 5. Build the Project
+make
+# Output:
+# gcc -Wall -Wextra -std=c99 -c main.c  
+# gcc -Wall -Wextra -std=c99 -c fs.c  
+# gcc -Wall -Wextra -std=c99 -o mini_fs main.o fs.o
+
+# 6. Remove Existing Disk Image (Optional)
+rm -f disk.img
+
+# 7. Format the File System
+./mini_fs mkfs
+# Output:
+# Disk formatted successfully.
+
+# 8. Create Directory
+./mini_fs mkdir_fs /docs
+# Output:
+# Directory created: /docs
+
+# 9. Create File
+./mini_fs create_fs /docs/notes.txt
+# Output:
+# File created: /docs/notes.txt
+
+# 10. Write to File
+./mini_fs write_fs /docs/notes.txt MerhabaMiniFS
+# Output:
+# 13
+
+# 11. Read File
+./mini_fs read_fs /docs/notes.txt
+# Output:
+# MerhabaMiniFS
+
+# 12. List Directory Contents
+./mini_fs ls_fs /docs
+# Output:
+# notes.txt
+
+# 13. Delete File
+./mini_fs delete_fs /docs/notes.txt
+# Output:
+# File deleted: /docs/notes.txt
+
+# 14. Delete Directory
+./mini_fs rmdir_fs /docs
+# Output:
+# Directory deleted: /docs
+
+# 15. Run Automated Check
+make check
+# Output:
+# ./mini_fs < tests/commands.txt > tests/output.txt 2>/dev/null
+# sed -i '1s/^\xEF\xBB\xBF//' tests/output.txt
+# sed -i '1s/^\xEF\xBB\xBF//' tests/expected_output.txt
+# ✅ Test passed: Output matches expected.

@@ -1,0 +1,68 @@
+[1746219659.072786] Initial stock: Product 0: 5 Product 1: 5 Product 2: 5 
+[1746219659.073765] Customer 2 added Product 0 (qty: 1) to cart | Remaining stock: 4
+[1746219659.073906] Customer 2 DECIDED to PURCHASE Product 0 (qty: 1)
+[1746219659.074017] Customer 2 SUCCESSFULLY purchased Product 0 (qty: 1)
+[1746219659.074147] Customer 1 added Product 1 (qty: 1) to cart | Remaining stock: 4
+[1746219659.074252] Customer 1 DECIDED to PURCHASE Product 1 (qty: 1)
+[1746219659.074338] Customer 1 SUCCESSFULLY purchased Product 1 (qty: 1)
+[1746219659.074530] Customer 3 added Product 0 (qty: 3) to cart | Remaining stock: 1
+[1746219659.074664] Customer 3 DECIDED to PURCHASE Product 0 (qty: 3)
+[1746219659.074747] Customer 3 SUCCESSFULLY purchased Product 0 (qty: 3)
+[1746219659.075063] Customer 4 added Product 0 (qty: 1) to cart | Remaining stock: 0
+[1746219659.075166] Customer 4 DECIDED to PURCHASE Product 0 (qty: 1)
+[1746219659.075250] Customer 4 SUCCESSFULLY purchased Product 0 (qty: 1)
+[1746219659.075397] Customer 1 FAILED to add Product 0 (qty: 2) to cart | Insufficient stock: 0
+[1746219659.075552] Customer 5 added Product 2 (qty: 2) to cart | Remaining stock: 3
+[1746219659.075657] Customer 5 DECIDED to PURCHASE Product 2 (qty: 2)
+[1746219659.075737] Customer 5 SUCCESSFULLY purchased Product 2 (qty: 2)
+[1746219913.771237] Initial stock: Product 0: 5 Product 1: 5 Product 2: 5 
+[1746219913.772002] Customer 1 added Product 1 (qty: 1) to cart | Remaining stock: 4
+[1746219913.772132] Customer 1 DECIDED to PURCHASE Product 1 (qty: 1)
+[1746219913.772218] Customer 1 SUCCESSFULLY purchased Product 1 (qty: 1)
+[1746219913.772354] Customer 2 added Product 0 (qty: 1) to cart | Remaining stock: 4
+[1746219913.772455] Customer 2 DECIDED to PURCHASE Product 0 (qty: 1)
+[1746219913.772538] Customer 2 SUCCESSFULLY purchased Product 0 (qty: 1)
+[1746219913.772675] Customer 1 added Product 0 (qty: 2) to cart | Remaining stock: 2
+[1746219913.772768] Customer 1 DECIDED to PURCHASE Product 0 (qty: 2)
+[1746219913.772846] Customer 1 SUCCESSFULLY purchased Product 0 (qty: 2)
+[1746219913.773271] Customer 4 added Product 0 (qty: 1) to cart | Remaining stock: 1
+[1746219913.773399] Customer 4 DECIDED to PURCHASE Product 0 (qty: 1)
+[1746219913.773479] Customer 4 SUCCESSFULLY purchased Product 0 (qty: 1)
+[1746219913.773618] Customer 3 FAILED to add Product 0 (qty: 3) to cart | Insufficient stock: 1
+[1746219913.773996] Customer 5 added Product 2 (qty: 2) to cart | Remaining stock: 3
+[1746219913.774099] Customer 5 DECIDED to PURCHASE Product 2 (qty: 2)
+[1746219913.774175] Customer 5 SUCCESSFULLY purchased Product 2 (qty: 2)
+[1746894701.956977] Initial stock: Product 0: 5 Product 1: 5 Product 2: 5 
+[1746894701.958508] Customer 2 added Product 0 (qty: 1) to cart | Remaining stock: 4
+[1746894701.958649] Customer 2 DECIDED to PURCHASE Product 0 (qty: 1)
+[1746894701.958733] Customer 2 SUCCESSFULLY purchased Product 0 (qty: 1)
+[1746894701.958907] Customer 1 added Product 1 (qty: 1) to cart | Remaining stock: 4
+[1746894701.959023] Customer 1 DECIDED to PURCHASE Product 1 (qty: 1)
+[1746894701.959102] Customer 1 SUCCESSFULLY purchased Product 1 (qty: 1)
+[1746894701.959260] Customer 1 added Product 0 (qty: 2) to cart | Remaining stock: 2
+[1746894701.959388] Customer 1 DECIDED to PURCHASE Product 0 (qty: 2)
+[1746894701.959476] Customer 1 SUCCESSFULLY purchased Product 0 (qty: 2)
+[1746894701.959878] Customer 3 FAILED to add Product 0 (qty: 3) to cart | Insufficient stock: 2
+[1746894701.960134] Customer 4 added Product 0 (qty: 1) to cart | Remaining stock: 1
+[1746894701.960346] Customer 4 DECIDED to PURCHASE Product 0 (qty: 1)
+[1746894701.960494] Customer 4 SUCCESSFULLY purchased Product 0 (qty: 1)
+[1746894701.960825] Customer 5 added Product 2 (qty: 2) to cart | Remaining stock: 3
+[1746894701.960920] Customer 5 DECIDED to PURCHASE Product 2 (qty: 2)
+[1746894701.960998] Customer 5 SUCCESSFULLY purchased Product 2 (qty: 2)
+[1746895095.484569] Initial stock: Product 0: 5 Product 1: 5 Product 2: 5 
+[1746895095.485527] Customer 1 added Product 1 (qty: 1) to cart | Remaining stock: 4
+[1746895095.485691] Customer 1 DECIDED to PURCHASE Product 1 (qty: 1)
+[1746895095.485811] Customer 1 SUCCESSFULLY purchased Product 1 (qty: 1)
+[1746895095.485975] Customer 1 added Product 0 (qty: 2) to cart | Remaining stock: 3
+[1746895095.486084] Customer 1 DECIDED to PURCHASE Product 0 (qty: 2)
+[1746895095.486169] Customer 1 SUCCESSFULLY purchased Product 0 (qty: 2)
+[1746895095.486360] Customer 2 added Product 0 (qty: 1) to cart | Remaining stock: 2
+[1746895095.486485] Customer 2 DECIDED to PURCHASE Product 0 (qty: 1)
+[1746895095.486579] Customer 2 SUCCESSFULLY purchased Product 0 (qty: 1)
+[1746895095.486991] Customer 3 FAILED to add Product 0 (qty: 3) to cart | Insufficient stock: 2
+[1746895095.487153] Customer 4 added Product 0 (qty: 1) to cart | Remaining stock: 1
+[1746895095.487261] Customer 4 DECIDED to PURCHASE Product 0 (qty: 1)
+[1746895095.487349] Customer 4 SUCCESSFULLY purchased Product 0 (qty: 1)
+[1746895095.487684] Customer 5 added Product 2 (qty: 2) to cart | Remaining stock: 3
+[1746895095.487801] Customer 5 DECIDED to PURCHASE Product 2 (qty: 2)
+[1746895095.487890] Customer 5 SUCCESSFULLY purchased Product 2 (qty: 2)
